@@ -1,0 +1,100 @@
+# =========================================
+# FastAPI + Python + Alembic + macOS
+# =========================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.env/
+.envrc
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Environment variables file
+*.env
+
+# PyInstaller
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Unit test / coverage reports
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# mypy
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# SQLAlchemy / Alembic
+alembic/__pycache__/
+alembic/versions/__pycache__/
+alembic/versions/*.pyc
+alembic.ini~
+
+# Logs
+logs/
+*.log
+
+# VSCode / PyCharm
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Backup files
+*.bak
+*.swp
+*~
+
+# Compiled binary files
+*.so
+*.dll
+*.dylib
+
+# Build outputs
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# PyCharm & VSCode configs
+*.iml
+*.code-workspace
+
+# Docker / local development (optional)
+docker-compose.override.yml
+.dockerignore
+
+# NodeJS (if you serve frontend in same repo)
+node_modules/
+frontend/dist/
+frontend/node_modules/
